@@ -13,9 +13,11 @@ Asisten penyusun **Bukti Dukung SKP bulanan** berbasis AI Agent. Dirancang khusu
 
 ## Cara Pakai (Untuk Pengguna Non-Teknis)
 
+> **Ingin panduan versi PDF siap baca/cetak?** Unduh atau buka langsung [Panduan Setup dan Penggunaan (PDF)](docs/Panduan-Setup-dan-Penggunaan.pdf).
+
 Anda **tidak perlu** mengerti coding, Markdown, atau terminal. Cukup 3 langkah:
 
-1. **Unduh / Clone folder ini** ke komputer Anda (pastikan Python 3.10+ sudah terpasang).
+1. **Unduh folder ini** langsung lewat [tautan Download ZIP](https://github.com/fachryluid/skp-bukti-dukung-kit/archive/refs/heads/main.zip) lalu ekstrak ke komputer Anda (pastikan Python 3.10+ sudah terpasang).
 2. **Buka folder ini di aplikasi AI Agent** pilihan Anda (misalnya **Antigravity**, **Claude Code**, **Codex**, atau **Cursor**).
 3. **Langsung mulai mengobrol**, misalnya ketik:
    > *"Halo, saya mau mulai bikin bukti dukung SKP."*
@@ -44,6 +46,7 @@ Agar laporan bulan Januari sampai Desember selalu nyambung tanpa membebani AI:
 ├── AGENTS.md                        # Aturan utama lintas AI Agent
 ├── CLAUDE.md                        # Pointer otomatis untuk Claude Code
 ├── .agents/skills/skp-bukti-dukung/ # Skill utama + referensi aturan penulisan, PII, & QA visual
+├── docs/                            # Panduan Setup & Penggunaan versi PDF siap unduh
 ├── config/                          # Profil instansi & daftar RHK (auto-dibuat saat onboarding)
 ├── inbox/                           # Folder drop screenshot opsional bagi pengguna
 ├── scripts/

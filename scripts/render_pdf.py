@@ -92,8 +92,13 @@ def register_fonts(profile: dict[str, Any]) -> tuple[str, str]:
 
 
 def format_inline(text: str) -> str:
-    """Konversi penanda Markdown inline (**bold**, *italic*, `code`) ke markup ReportLab Paragraph."""
+    """Konversi penanda Markdown inline (link, **bold**, *italic*, `code`) ke markup ReportLab Paragraph."""
     out = escape(text)
+    out = re.sub(
+        r"\[([^\]]+)\]\((https?://[^)\s]+)\)",
+        r"<a href='\2' color='#21485B'><u>\1</u></a>",
+        out,
+    )
     out = re.sub(r"`([^`]+)`", r"<font face='Courier'>\1</font>", out)
     out = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", out)
     out = re.sub(r"(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)", r"<i>\1</i>", out)

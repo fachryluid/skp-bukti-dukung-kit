@@ -1,0 +1,11 @@
+instansi: SKP BUKTI DUKUNG KIT
+unit_kerja: Panduan Setup & Penggunaan untuk Pengguna
+tema:
+  warna_utama: "#21485B"
+  warna_teks: "#253440"
+  warna_sekunder: "#59636B"
+  warna_header_tabel: "#EAF0F3"
+  warna_masking: "#D9DEE3"
+font:
+  regular: ""
+  bold: ""
