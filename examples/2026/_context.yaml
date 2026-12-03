@@ -1,0 +1,20 @@
+tahun: 2026
+last_completed_month: "2026-01"
+
+baseline_inventaris:
+  LAYANAN:
+    judul: Pengelolaan Layanan Digital Instansi
+    jumlah_layanan: 4
+    daftar_layanan:
+      - Portal Informasi Instansi
+      - Sistem Helpdesk Layanan
+      - Aplikasi Persuratan Internal
+      - Dasbor Monitoring Layanan
+    catatan_penting: []
+
+proyek_berjalan:
+  - id: HELPDESK_V2
+    rhk: LAYANAN
+    status: aktif_bertahap
+    riwayat:
+      "2026-01": "Peluncuran form pengaduan baru dan pengujian notifikasi otomatis."

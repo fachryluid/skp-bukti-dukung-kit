@@ -1,0 +1,23 @@
+# Lingkungan Python & cache
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Folder kerja sementara & hasil QA visual
+tmp/
+
+# Data pribadi & laporan aktual (agar aman saat push ke repo publik)
+/laporan/
+/2026/
+/inbox/*
+!/inbox/.gitkeep
+
+# Konfigurasi instansi/pegawai pribadi (hanya *.example.yaml yang dipublikasikan)
+config/profile.yaml
+config/rhk/*.yaml
+!config/rhk/*.example.yaml
+
+# OS files
+.DS_Store
+Thumbs.db

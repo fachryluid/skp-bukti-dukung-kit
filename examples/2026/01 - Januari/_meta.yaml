@@ -1,0 +1,25 @@
+periode: "2026-01"
+periode_label: Januari 2026
+status: final
+terakhir_diperbarui: "2026-02-01"
+
+pekerjaan:
+  - id: LAYANAN-01
+    rhk: LAYANAN
+    kategori: utama
+    ringkasan: "Pembaruan form pengaduan pada Sistem Helpdesk Layanan"
+    status_dukungan: lengkap
+    bukti: [L-01]
+    batas: "Tanggal pengambilan gambar tidak tercantum; bukti menunjukkan tampilan form aktif."
+
+register_bukti:
+  - id: L-01
+    rhk: LAYANAN
+    file: "assets/layanan-digital/01-contoh-helpdesk.png"
+    tanggal_tampil: "2026-01-24"
+    tanggal_ambil: null
+    fakta_didukung: "Tampilan tiket contoh HLP-2026-001 berstatus Selesai pada 24 Januari 2026."
+    batas: "Nomor kontak pelapor disamarkan pada salinan PDF."
+    pii_masked: true
+
+kelengkapan_kurang: []

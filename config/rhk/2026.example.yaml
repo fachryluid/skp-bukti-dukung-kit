@@ -1,0 +1,26 @@
+# Contoh daftar RHK (Rencana Hasil Kerja) tahunan.
+# Pada perangkat baru, pengguna cukup mengirim screenshot SKP dari e-Kinerja ke AI Agent
+# agar config/rhk/<tahun>.yaml dibuatkan secara otomatis.
+
+tahun: 2026
+
+rhk:
+  - nomor: "01"
+    id: LAYANAN
+    judul: Pengelolaan Layanan Digital Instansi
+    short_title: Pengelolaan layanan digital
+    slug: layanan-digital
+    indikator:
+      kuantitas: "4 layanan"
+      kualitas: "100%"
+      waktu: "12 bulan"
+
+  - nomor: "02"
+    id: INFRA
+    judul: Pemeliharaan Infrastruktur Server dan Jaringan
+    short_title: Pemeliharaan infrastruktur
+    slug: infrastruktur-server
+    indikator:
+      kuantitas: "10 server"
+      kualitas: "100%"
+      waktu: "12 bulan"

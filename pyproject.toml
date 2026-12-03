@@ -1,0 +1,14 @@
+[project]
+name = "skp-bukti-dukung-kit"
+version = "0.1.0"
+description = "Kit open-source berbasis AI Agent untuk menyusun Bukti Dukung SKP bulanan dari cerita dan screenshot."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "reportlab>=4.0.0",
+    "Pillow>=10.0.0",
+    "pypdf>=4.0.0",
+    "PyYAML>=6.0.0",
+    "pypdfium2>=4.26.0",
+]
